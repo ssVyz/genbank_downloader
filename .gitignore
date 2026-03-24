@@ -2,3 +2,4 @@
 *.md
 nul
 __pycache__/
+!README.md
